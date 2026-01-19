@@ -1,0 +1,117 @@
+:root {
+  /* Warm & Human Palette */
+  --primary-color: #E09F7D;
+  /* Warm Terracotta */
+  --primary-dark: #C78265;
+  --primary-light: #F2C5AF;
+
+  --success-color: #95B8A8;
+  /* Sage Green */
+  --danger-color: #E68585;
+  /* Soft Red */
+  --warning-color: #F2C975;
+  /* Muted Yellow */
+
+  --text-primary: #4A4036;
+  /* Warm Dark Brown/Grey */
+  --text-secondary: #8C8174;
+  /* Warm Medium Grey */
+  --text-light: #B0A69B;
+
+  --bg-page: #FAF9F6;
+  /* Off-white / Cream */
+  --bg-surface: #FFFFFF;
+  --bg-hover: #F5F2EB;
+
+  --border-color: #EBE5DC;
+
+  /* Soft Shapes */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 30px;
+  --radius-pill: 50px;
+
+  /* Gentle Shadows */
+  --shadow-sm: 0 4px 12px rgba(74, 64, 54, 0.04);
+  --shadow-md: 0 8px 24px rgba(74, 64, 54, 0.06);
+  --shadow-lg: 0 16px 40px rgba(74, 64, 54, 0.08);
+
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rubik', 'Nunito', sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  direction: rtl;
+  line-height: 1.6;
+}
+
+.app {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 3rem 2.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.app-header h1 {
+  color: var(--text-primary);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text-secondary);
+}
+
+.empty-state p {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.empty-state-subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 1rem 0.5rem;
+  }
+
+  .container {
+    padding: 1.5rem;
+    border-radius: 15px;
+  }
+
+  .app-header h1 {
+    font-size: 2rem;
+  }
+}
